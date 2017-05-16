@@ -3,7 +3,7 @@ Welcome to the Wiki of the M2J Modula-2 Compiler & Translator Project
 
 ### Objective ###
 
-The objective of this project is to develop a highly portable, reliable, readable and maintainable multi-dialect Modula-2 to Java translator and via-Java compiler that is 100% feature compatible with the M2C and M2Sharp translator/compilers.
+The objective of this project is to develop a highly portable, reliable, readable and maintainable multi-dialect Modula-2 to Java translator and via-Java compiler that is 100% feature compatible with the M2C and M2Sharp translators/compilers.
 
 ### Purpose ###
 
