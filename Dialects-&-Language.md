@@ -286,7 +286,7 @@ PIM module priority syntax is recognised in all dialect modes but always ignored
 The size of built-in type `WORD` is implementation defined. In M2J it is defined as one octet.
 
 ### Disabling Sections of Source Code ###
-M2Sharp supports special non-nesting tags `?<` and `>?` to temporarily and safely disable arbitrary sections of source code. The tags must always be used at the first column of a line. The compiler emits a warning for each disabled code section.
+M2J supports special non-nesting tags `?<` and `>?` to temporarily and safely disable arbitrary sections of source code. The tags must always be used at the first column of a line. The compiler emits a warning for each disabled code section.
 ```modula-2
 MODULE Foo;
 ?<
