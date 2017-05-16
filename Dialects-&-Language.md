@@ -263,7 +263,7 @@ SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
 
 ### Foreign Function Interface Pragma ###
 
-M2Sharp supports a foreign function interface pragma to declare a Modula-2 definition module as an interface for a foreign implementation module written in Java. The definition module identifier must match the Java library name.
+M2J supports a foreign function interface pragma to declare a Modula-2 definition module as an interface for a foreign implementation module written in Java. The definition module identifier must match the Java library name.
 ```modula-2
 DEFINITION MODULE FooLib <*$FFI="JVM"*>;
 (* Modula-2 interface for Java library *)
