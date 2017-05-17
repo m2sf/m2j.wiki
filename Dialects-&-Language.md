@@ -301,5 +301,12 @@ The size of built-in type `WORD` is implementation defined. In M2J it is defined
 
 ### Source File Types ###
 
-Definition module source files have file type `.def` or `.DEF`. Implementation and program module source files have file type `.mod` or `.MOD`.
+The compiler recognises source files according to their file types.
+
+Source File            | File Types
+-----------------------|------------------
+Definition modules     | `.def` or `.DEF`
+Implementation modules | `.mod` or `.MOD`
+Program modules        | `.mod` or `.MOD`
+
 +++
