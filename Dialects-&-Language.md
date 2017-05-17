@@ -112,7 +112,7 @@ In addition to the basic PIM subset, the extended dialect supports a number of l
 #### Line Comments ####
 In addition to block comments, the extended dialect supports Fortran-style line comments.
 ```fortran
-! this is a line comment, terminating and the end-of-line
+! this is a line comment, terminating at the end-of-line
 ```
 
 #### Lowline Character in Identifiers ####
@@ -123,7 +123,7 @@ CONST ASCII_TAB = CHR(9);
 This feature is disabled by default and may be enabled by compiler option `--lowline-identifiers`. It is primarily intended for use with foreign function interfaces.
 
 #### Prefix Literals ####
-In place of PIM-style postfix literals, the extended dialect uses C-style prefix literals.
+In place of PIM-style suffix literals, the extended dialect uses C-style prefix literals.
 ```modula-2
 CONST int = 0xFF00; (* whole number *)
 CONST newLine = 0uA; (* character *)
