@@ -299,4 +299,7 @@ Please note that these tags are debugging aids. They should be removed again bef
 
 The size of built-in type `WORD` is implementation defined. In M2J it is defined as one octet.
 
+### Source File Types ###
+
+Definition module source files have file type `.def` or `.DEF`. Implementation and program module source files have file type `.mod` or `.MOD`.
 +++
