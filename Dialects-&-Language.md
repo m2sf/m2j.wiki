@@ -100,12 +100,12 @@ In addition to the basic PIM subset, the extended dialect supports a number of l
 * prefix literals replacing suffix literals
 * escaped tab and newline in string literals
 * increment and decrement statements
-* CONST parameters
+* `CONST` parameters
 * variadic parameters
 * extensible record types
 * variable size record types
 * unified conversion function
-* explicit CAST function
+* explicit `CAST` function
 * additional builtins
 * foreign function interface pragmas
 
