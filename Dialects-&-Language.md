@@ -64,6 +64,9 @@ foo := SYSTEM.CAST(FooType, bar); (* in place of FooType(bar) *)
 bar := SYSTEM.CAST(BarType, foo); (* in place of BarType(foo) *)
 ```
 
+### Module Priority ###
+Module priority syntax is recognised but always ignored.
+
 ## Language Features of the Extended Dialect ##
 
 ### Omissions ###
@@ -74,6 +77,7 @@ Outdated and unsafe PIM language features are omitted in the extended dialect:
 * no unqualified import
 * no implicit cast
 * no variant records
+* no module priority
 * no local modules
 * no WITH statement
 
@@ -277,9 +281,6 @@ END FooLib.
 ```
 
 ## Implementation Defined Features Common To All Dialects ##
-
-### Module Priority ###
-PIM module priority syntax is recognised in all dialect modes but always ignored.
 
 ### Size of Type WORD ###
 The size of built-in type `WORD` is implementation defined. In M2J it is defined as one octet.
