@@ -2,7 +2,7 @@
     m2j informationOptions
 or
 
-    m2j [productOptions] sourcefile [diagnosticOptions]
+    m2j [dialects] [products] [capabilities] sourcefile [diagnostics]
 
 ### Information Options ###
     --help, -h
