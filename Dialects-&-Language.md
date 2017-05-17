@@ -107,7 +107,7 @@ In addition to the basic PIM subset, the extended dialect supports a number of l
 * unified conversion function
 * explicit CAST function
 * additional builtins
-* Foreign function interface pragmas
+* foreign function interface pragmas
 
 #### Line Comments ####
 In addition to block comments, the extended dialect supports Fortran-style line comments.
