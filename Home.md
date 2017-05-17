@@ -22,7 +22,7 @@ The grammar of the compiler is in the project repository
 
 https://github.com/m2sf/m2j/blob/master/m2j-grammar.gll
 
-For syntax diagrams, see section [Syntax Diagrams](https://github.com/m2sf/m2j/wiki/Syntax-Diagrams).
+For graphical representation of the grammar, see section [Syntax Diagrams](https://github.com/m2sf/m2j/wiki/Syntax-Diagrams).
 
 ### License ###
 
