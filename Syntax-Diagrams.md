@@ -39,6 +39,9 @@
 #### constDefinition ####
 ![Constant Definition](https://github.com/m2sf/m2j/blob/master/png/constDefinition.png)
 
+#### constExpression ####
+![Constant Expression](https://github.com/m2sf/m2j/blob/master/png/constExpression.png)
+
 #### typeDefinition (PIM) ####
 ![Type Definition](https://github.com/m2sf/m2j/blob/master/png/typeDefinitionPIM.png)
 <br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
