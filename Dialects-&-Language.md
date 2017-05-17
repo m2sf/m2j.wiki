@@ -264,19 +264,19 @@ Further, module `UNSAFE` provides the following bit manipulation primitives:
 SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
 ```
 
-### Foreign Function Interface Pragma ###
-M2J supports a foreign function interface pragma to declare a Modula-2 definition module as an interface for a foreign implementation module written in Java. The definition module identifier must match the Java library name.
+### Foreign Function Interface Pragmas ###
+M2J supports foreign function interface pragmas `FFI` to declare a Modula-2 definition module as an interface for a foreign implementation module written in Java and `FFIDENT` to map a Modula-2 identifier to a Java identifier.
 ```modula-2
-DEFINITION MODULE FooLib <*FFI="JVM"*>;
-(* Modula-2 interface for Java library *)
+DEFINITION MODULE Flintstones <*FFI="JVM"*> <*FFIDENT="com.jurassic.flintstones"*>;
+(* Modula-2 interface for Java package com.jurassic.flintstones *)
 
-PROCEDURE foo ( bar : INTEGER );
-(* => public void foo (int bar); *)
+PROCEDURE Fred ( foo : INTEGER );
+(* => public void Fred (int foo); *)
 
-PROCEDURE baz ( bam : CARDINAL ) : INTEGER;
-(* => public int baz (uint bam); *)
+PROCEDURE Wilma ( bar : CARDINAL ) : INTEGER;
+(* => public int Wilma (uint bar); *)
 ...
-END FooLib.
+END Flintstones.
 ```
 
 ## Implementation Defined Features Common To All Dialects ##
