@@ -8,17 +8,17 @@ M2J supports the following Modula-2 dialects:
 #### Selecting PIM3 Mode ####
 To select the PIM3 dialect, use ...
 
-    m2j --pim3 sourcefile
+    m2j sourcefile --pim3
 
 #### Selecting PIM4 Mode ####
 To select the PIM4 dialect, use ...
 
-    m2j --pim4 sourcefile
+    m2j sourcefile --pim4
 
 #### Selecting Extended Mode ####
 To select the PIM3 dialect, use ...
 
-    m2j --ext sourcefile
+    m2j sourcefile --ext
 
 ## Language Features of the PIM Dialects ##
 When a PIM dialect is selected, certain outdated or unsafe language features specified in Wirth's language reports are disabled by default:
@@ -31,8 +31,8 @@ When a PIM dialect is selected, certain outdated or unsafe language features spe
 
 Any of these features may be individually enabled using [compiler options](https://github.com/m2sf/m2j/wiki/Compiler-Options). For full PIM compliance use ...
 
-    m2j --pim3 --compliant sourcefile
-    m2j --pim4 --compliant sourcefile
+    m2j sourcefile --pim3 --compliant
+    m2j sourcefile --pim4 --compliant
 
 #### Synonyms ####
 In place of PIM synonyms `~` and `&`, reserved words `NOT` and `AND` should be used.
