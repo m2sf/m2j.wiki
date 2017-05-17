@@ -265,10 +265,9 @@ SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
 ```
 
 ### Foreign Function Interface Pragma ###
-
 M2J supports a foreign function interface pragma to declare a Modula-2 definition module as an interface for a foreign implementation module written in Java. The definition module identifier must match the Java library name.
 ```modula-2
-DEFINITION MODULE FooLib <*$FFI="JVM"*>;
+DEFINITION MODULE FooLib <*FFI="JVM"*>;
 (* Modula-2 interface for Java library *)
 
 PROCEDURE foo ( bar : INTEGER );
@@ -282,10 +281,8 @@ END FooLib.
 
 ## Implementation Defined Features Common To All Dialects ##
 
-### Size of Type WORD ###
-The size of built-in type `WORD` is implementation defined. In M2J it is defined as one octet.
-
 ### Disabling Sections of Source Code ###
+
 M2J supports special non-nesting tags `?<` and `>?` to temporarily and safely disable arbitrary sections of source code. The tags must always be used at the first column of a line. The compiler emits a warning for each disabled code section.
 ```modula-2
 MODULE Foo;
@@ -297,5 +294,9 @@ BEGIN
 END Foo.
 ```
 Please note that these tags are debugging aids. They should be removed again before the code is committed to a repository or published or shipped. They should not be used for commenting either. Hence the warnings.
+
+### Size of Type WORD ###
+
+The size of built-in type `WORD` is implementation defined. In M2J it is defined as one octet.
 
 +++
