@@ -95,6 +95,19 @@ Some changes relative to PIM3 and PIM4 apply:
 
 ### Extensions ###
 In addition to the basic PIM subset, the extended dialect supports a number of language extensions drawn from Oberon and Modula-2 R10 which are described below.
+* line comments
+* lowline character in identifiers
+* prefix literals replacing suffix literals
+* escaped tab and newline in string literals
+* increment and decrement statements
+* CONST parameters
+* variadic parameters
+* extensible record types
+* variable size record types
+* unified conversion function
+* explicit CAST function
+* additional builtins
+* Foreign function interface pragmas
 
 #### Line Comments ####
 In addition to block comments, the extended dialect supports Fortran-style line comments.
