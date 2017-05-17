@@ -267,14 +267,15 @@ SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
 ### Foreign Function Interface Pragmas ###
 M2J supports foreign function interface pragmas `FFI` to declare a Modula-2 definition module as an interface for a foreign implementation module written in Java and `FFIDENT` to map a Modula-2 identifier to a Java identifier.
 ```modula-2
-DEFINITION MODULE Flintstones <*FFI="JVM"*> <*FFIDENT="com.jurassic.flintstones"*>;
 (* Modula-2 interface for Java package com.jurassic.flintstones *)
+DEFINITION MODULE Flintstones <*FFI="JVM"*>
+  <*FFIDENT="com.jurassic.flintstones"*>;
 
-PROCEDURE Fred ( foo : INTEGER );
-(* => public void Fred (int foo); *)
+PROCEDURE Fred ( foo : INTEGER ) <*FFIDENT="fred"*>;
+(* => public void fred (int foo); *)
 
-PROCEDURE Wilma ( bar : CARDINAL ) : INTEGER;
-(* => public int Wilma (uint bar); *)
+PROCEDURE wilma ( bar : CARDINAL ) : INTEGER;
+(* => public int wilma (uint bar); *)
 ...
 END Flintstones.
 ```
